@@ -1,3 +1,94 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// Notey Notes - custom Quartz styling
+
+:root {
+  --note-accent: #7a8f7a;
+  --note-accent-soft: rgba(122, 143, 122, 0.12);
+  --note-paper-shadow: 0 10px 30px rgba(47, 42, 36, 0.08);
+}
+
+[saved-theme="dark"] {
+  --note-accent: #93ab93;
+  --note-accent-soft: rgba(147, 171, 147, 0.14);
+  --note-paper-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+}
+
+body {
+  letter-spacing: 0.003em;
+}
+
+article {
+  line-height: 1.8;
+}
+
+article > h1 {
+  letter-spacing: -0.02em;
+  margin-bottom: 0.75rem;
+}
+
+article h2 {
+  margin-top: 2rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--lightgray);
+}
+
+article a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+article a:hover {
+  color: var(--tertiary);
+}
+
+/* Book covers */
+article img[alt~="cover"],
+article img[alt*="cover"] {
+  border-radius: 6px;
+  box-shadow: var(--note-paper-shadow);
+  border: 1px solid var(--lightgray);
+}
+
+/* Callouts */
+.callout[data-callout="reflection"] {
+  --callout-color: 122, 143, 122;
+  --callout-icon: lucide-notebook-pen;
+}
+
+.callout[data-callout="quote-note"] {
+  --callout-color: 180, 140, 90;
+  --callout-icon: lucide-quote;
+}
+
+.callout[data-callout="info"] {
+  --callout-color: 90, 74, 58;
+}
+
+/* Blockquotes */
+article blockquote {
+  border-left: 3px solid var(--tertiary);
+  background: var(--note-accent-soft);
+  border-radius: 0 6px 6px 0;
+  padding: 0.75rem 1rem;
+}
+
+/* Tables */
+article table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+article th,
+article td {
+  border-bottom: 1px solid var(--lightgray);
+}
+
+/* Subtle page feel */
+.center > article {
+  padding-bottom: 2rem;
+}
+
+footer {
+  opacity: 0.9;
+}
