@@ -1,13 +1,13 @@
 ---
 publish: true
 created: 2026-11-04T14:44:41.902Z
-modified: 2026-11-18T14:44:57.375Z
+modified: 2026-11-26T17:49:05.950Z
 ---
 
 2026-11-18:
 
 - I start out from scratch
-- First thing is ==🔴literature search==
+- First thing is ==literature search==
   - [Web of Science](https://www.webofscience.com/wos/woscc/smart-search) / [Scopus](https://www.scopus.com/pages/home#basic): Essential for systematic searches, tracking citation networks, and finding high-impact peer-reviewed journals.
 
   - EconLit (via EBSCO): The premier index specifically for economic literature, covering journals, working papers, and dissertations.
