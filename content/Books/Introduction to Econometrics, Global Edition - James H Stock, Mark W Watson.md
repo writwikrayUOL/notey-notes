@@ -1,7 +1,24 @@
 ---
 publish: true
 title: Introduction to Econometrics, Global Edition
-description: For courses in introductory econometrics. Engaging applications bring the theory and practice of modern econometrics to life Ensure students grasp the relevance of econometrics with Introduction to Econometrics -- the text that connects modern theory and practice with motivating, engaging applications. The 4th Edition, Global Edition, maintains a focus on currency, while building on the philosophy that applications should drive the theory, not the other way around. The text incorporates real-world questions and data, and methods that are immediately relevant to the applications. With very large data sets increasingly being used in economics and related fields, a new chapter dedicated to Big Data helps students learn about this growing and exciting area. This coverage and approach make the subject come alive for students and helps them to become sophisticated consumers of econometrics. Pearson MyLab(tm) Economics is not included. Students, if Pearson MyLab Economics is a recommended/mandatory component of the course, please ask your instructor for the correct ISBN. Pearson MyLab Economics should only be purchased when required by an instructor. Instructors, contact your Pearson representative for more information. Reach every student by pairing this text with Pearson MyLab Economics MyLab(tm) is the teaching and learning platform that empowers you to reach every student. By combining trusted author content with digital tools and a flexible platform, MyLab personalizes the learning experience and improves results for each student. The 4th Edition features expanded exercise sets in Pearson MyLab Economics, offering more flexibility to instructors as they build assignments.
 created: 2026-10-26T18:25:37.826Z
-modified: 2026-11-04T14:03:24.070Z
+modified: 2026-11-26T17:05:46.916Z
 ---
+
+_Disclaimer: These are my personal notes and reflections on Introduction to Econometrics, Global Edition by James H Stock, Mark W Watson. All direct quotes belong to the respective author and publisher._
+
+## Reading Journey
+
+- 2026-11-26: Started
+- 2026-11-26: 1-54
+
+## Ch1 Economic Questions and Data
+
+- Econometrics is the science and art of using economic theory and statistical techniques to analyze economic data. Econometric methods are used in many branches of economics, including finance, labor economics, macroeconomics, microeconomics, marketing, and economic policy. Econometric methods are also commonly used in other social sciences, including political science and sociology.
+- Decisions require quantitative answers to quantitative questions.
+- 4 Questions:
+  - Question #1: Does Reducing Class Size Improve Elementary School Education?
+    - With fewer students in the classroom, the argument goes, each student gets more of the teacher’s attention, there are fewer class disruptions, learning is enhanced, and grades improve
+    - common sense cannot provide a quantitative answer to the question of what exactly is the effect on basic learning of reducing class size. To provide such an answer, we must examine empirical evidence—that is, evidence based on data—relating class size to basic learning in elementary schools.
+    - data: 420 California school districts in 1999. Students in districts with small class sizes tend to perform better on standardized tests than students in districts with larger classes
+    - we use multiple regression analysis to isolate the effect of changes in class size from changes in other factors, such as the economic background of the students.

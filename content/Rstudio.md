@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-12T10:33:42.179Z
-modified: 2026-10-26T10:15:36.199Z
+modified: 2026-10-26T10:52:44.524Z
 ---
 
 # Some notes on Rstudio and R
@@ -125,7 +125,7 @@ summary(iris2)
 
 ```
 
-z
+More demo (with some output as well):
 
 ```R
 
